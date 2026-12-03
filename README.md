@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Eng.Bahaa Magdy 👋
 
-<!--
-**BahaaMagdi/BahaaMagdi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**QA / Software Test Engineer** | Mechatronics Engineering fresh graduate (2025) | Completed my military service
 
-Here are some ideas to get you started:
+I build automated tests and care about software quality. My background in embedded systems and automotive software (AUTOSAR) gives me a strong eye for detail, requirements, and how systems fail.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+
+• **Test automation:** Selenium WebDriver, TestNG, Allure Reports
+• **Languages:** Java
+• **API testing:** Postman
+• **Tools:** Git & GitHub, Eclipse
+• **QA knowledge:** ISTQB Foundation (V4) concepts, test design, bug reporting
+• **Background:** Embedded systems, automotive software (AUTOSAR)
+
+## 📫 Contact
+
+• LinkedIn: linkedin.com/in/eng-bahaa-magdy
+• Email: bahaa.magdy.ibrahim@gmail.com
+
+**Fun Facts:**
+  • I have a cat
+  • I run on hot chocolate or coffee
+  • Trying to make the gym a habit
+  • Hobbies: swimming and football
+
+I'm currently looking for software testing / QA opportunities.
