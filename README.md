@@ -22,13 +22,13 @@ I build automated tests and care about software quality. My background in embedd
 
 ## 🧐 Fun Facts
   
-    • I have a cat
+  • I have a cat
   
-    • I run on hot chocolate or coffee
+  • I run on hot chocolate or coffee
   
-    • Trying to make the gym a habit
+  • Trying to make the gym a habit
   
-    • Hobbies: swimming and football
+  • Hobbies: swimming and football
 
 ## 📫 Contact
 
