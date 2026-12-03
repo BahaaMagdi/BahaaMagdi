@@ -7,21 +7,33 @@ I build automated tests and care about software quality. My background in embedd
 ## 🛠 Skills
 
 • **Test automation:** Selenium WebDriver, TestNG, Allure Reports
-• **Languages:** Java
+
+• **Languages:** Java, C, Embedded C, Python, 
+
 • **API testing:** Postman
+
+• **Defect tracking:** Jira
+
 • **Tools:** Git & GitHub, Eclipse
+
 • **QA knowledge:** ISTQB Foundation (V4) concepts, test design, bug reporting
+
 • **Background:** Embedded systems, automotive software (AUTOSAR)
 
 ## 📫 Contact
 
 • LinkedIn: linkedin.com/in/eng-bahaa-magdy
+
 • Email: bahaa.magdy.ibrahim@gmail.com
 
-**Fun Facts:**
+## 🧐 Fun Facts
+  
   • I have a cat
+  
   • I run on hot chocolate or coffee
+  
   • Trying to make the gym a habit
+  
   • Hobbies: swimming and football
 
 I'm currently looking for software testing / QA opportunities.
