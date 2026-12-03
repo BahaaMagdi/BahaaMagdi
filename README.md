@@ -20,12 +20,6 @@ I build automated tests and care about software quality. My background in embedd
 
 • **Background:** Embedded systems, automotive software (AUTOSAR)
 
-## 📫 Contact
-
-• LinkedIn: linkedin.com/in/eng-bahaa-magdy
-
-• Email: bahaa.magdy.ibrahim@gmail.com
-
 ## 🧐 Fun Facts
   
   • I have a cat
@@ -35,5 +29,11 @@ I build automated tests and care about software quality. My background in embedd
   • Trying to make the gym a habit
   
   • Hobbies: swimming and football
+
+## 📫 Contact
+
+• LinkedIn: linkedin.com/in/eng-bahaa-magdy
+
+• Email: bahaa.magdy.ibrahim@gmail.com
 
 I'm currently looking for software testing / QA opportunities.
