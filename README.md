@@ -6,29 +6,29 @@ I build automated tests and care about software quality. My background in embedd
 
 ## 🛠 Skills
 
-• **Test automation:** Selenium WebDriver, TestNG, Allure Reports
+  • **Test automation:** Selenium WebDriver, TestNG, Allure Reports
 
-• **Languages:** Java, C, Embedded C, Python, 
+  • **Languages:** Java, C, Embedded C, Python, 
 
-• **API testing:** Postman
+  • **API testing:** Postman
 
-• **Defect tracking:** Jira
+  • **Defect tracking:** Jira
 
-• **Tools:** Git & GitHub, Eclipse
+  • **Tools:** Git & GitHub, Eclipse
 
-• **QA knowledge:** ISTQB Foundation (V4) concepts, test design, bug reporting
+  • **QA knowledge:** ISTQB Foundation (V4) concepts, test design, bug reporting
 
-• **Background:** Embedded systems, automotive software (AUTOSAR)
+  • **Background:** Embedded systems, automotive software (AUTOSAR)
 
 ## 🧐 Fun Facts
   
-  • I have a cat
+    • I have a cat
   
-  • I run on hot chocolate or coffee
+    • I run on hot chocolate or coffee
   
-  • Trying to make the gym a habit
+    • Trying to make the gym a habit
   
-  • Hobbies: swimming and football
+    • Hobbies: swimming and football
 
 ## 📫 Contact
 
